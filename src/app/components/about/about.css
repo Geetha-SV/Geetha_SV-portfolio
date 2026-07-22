@@ -1,0 +1,131 @@
+.about {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 4rem 2rem 5rem;
+}
+.about {
+  scroll-margin-top: 80px;
+  /* keep everything else you already have below this */
+}
+.section-label {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #3A6EA5;
+  margin: 0 0 0.75rem;
+}
+
+h2 {
+  font-family: 'Fraunces', serif;
+  font-size: 2.1rem;
+  font-weight: 600;
+  color: #1C2333;
+  margin: 0 0 2.5rem;
+  line-height: 1.25;
+}
+
+.about-layout {
+  display: flex;
+  gap: 3rem;
+  align-items: flex-start;
+}
+
+.about-photo {
+  flex-shrink: 0;
+  width: 220px;
+  padding-top: 0.5rem;
+}
+
+.photo-frame {
+  position: relative;
+  width: 100%;
+}
+
+.photo-frame::before {
+  content: '';
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  width: 100%;
+  height: 100%;
+  border: 1px solid #B8935A;
+  z-index: 0;
+}
+
+.photo-frame img {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  display: block;
+  filter: grayscale(15%);
+}
+
+.about-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.about-content p {
+  font-family: 'Inter', sans-serif;
+  font-size: 1.02rem;
+  line-height: 1.85;
+  color: #454E63;
+  margin: 0 0 1.5rem;
+}
+
+blockquote {
+  margin: 2.25rem 0;
+  padding-left: 1.25rem;
+  border-left: 2px solid #B8935A;
+  font-family: 'Fraunces', serif;
+  font-size: 1.15rem;
+  font-style: italic;
+  line-height: 1.6;
+  color: #1C2333;
+}
+
+.about-footer {
+  display: flex;
+  gap: 2.5rem;
+  margin-top: 3rem;
+  padding-top: 2rem;
+  border-top: 1px solid #E2E5EA;
+  flex-wrap: wrap;
+}
+
+.footer-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.footer-label {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #8A93A3;
+}
+
+.footer-value {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #1C2333;
+}
+
+@media (max-width: 700px) {
+  .about-layout {
+    flex-direction: column;
+    gap: 2rem;
+  }
+  .about-photo {
+    width: 160px;
+    margin: 0 auto;
+  }
+  h2 { font-size: 1.7rem; }
+  .about-footer { gap: 1.5rem; }
+}

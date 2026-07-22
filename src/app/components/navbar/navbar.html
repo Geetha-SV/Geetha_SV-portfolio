@@ -1,0 +1,16 @@
+<nav class="navbar">
+  <a href="#home" class="brand">Geetha S V</a>
+
+  <button class="menu-toggle" (click)="menuOpen = !menuOpen" aria-label="Toggle menu">
+    <span></span><span></span><span></span>
+  </button>
+
+  <ul class="nav-links" [class.open]="menuOpen">
+    <li><a href="#home" (click)="menuOpen = true">Home</a></li>
+    <li><a href="#about" (click)="menuOpen = true">About</a></li>
+    <li><a href="#skills" (click)="menuOpen = true">Skills</a></li>
+    <li><a href="#projects" (click)="menuOpen = true">Projects</a></li>
+    <li><a href="#education" (click)="menuOpen = true">Education</a></li>
+    <li><a href="#contact" (click)="menuOpen = true" class="cta">Contact</a></li>
+  </ul>
+</nav>

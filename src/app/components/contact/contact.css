@@ -1,0 +1,149 @@
+.contact {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 4rem 2rem 6rem;
+}
+
+.section-label {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #3A6EA5;
+  margin: 0 0 0.75rem;
+}
+
+h2 {
+  font-family: 'Fraunces', serif;
+  font-size: 2.1rem;
+  font-weight: 600;
+  color: #1C2333;
+  margin: 0 0 1rem;
+}
+
+.contact-intro {
+  font-family: 'Inter', sans-serif;
+  font-size: 1rem;
+  line-height: 1.7;
+  color: #5B6472;
+  margin: 0 0 3rem;
+  max-width: 560px;
+}
+
+.contact-layout {
+  display: flex;
+  gap: 4rem;
+  align-items: flex-start;
+}
+
+.contact-list {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid #E2E5EA;
+}
+
+.contact-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  padding: 1.1rem 0.25rem;
+  border-bottom: 1px solid #E2E5EA;
+  text-decoration: none;
+  transition: background 0.15s ease;
+}
+
+.contact-item:hover {
+  background: #F0F2F5;
+}
+
+.contact-label {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #8A93A3;
+}
+
+.contact-value {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #1C2333;
+}
+
+.contact-form {
+  flex: 1.2;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.form-group label {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #8A93A3;
+}
+
+.form-group input,
+.form-group textarea {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.95rem;
+  color: #1C2333;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid #E2E5EA;
+  padding: 0.6rem 0.2rem;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+  color: #B4BAC5;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-bottom-color: #3A6EA5;
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.send-btn {
+  align-self: flex-start;
+  margin-top: 0.5rem;
+  border: none;
+  cursor: pointer;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.95rem;
+  font-weight: 500;
+  padding: 0.7rem 1.5rem;
+  border-radius: 4px;
+  background: #3A6EA5;
+  color: #fff;
+  transition: background 0.2s ease;
+}
+
+.send-btn:hover {
+  background: #2F5A85;
+}
+
+@media (max-width: 768px) {
+  .contact-layout {
+    flex-direction: column;
+    gap: 2.5rem;
+  }
+  h2 { font-size: 1.7rem; }
+}
